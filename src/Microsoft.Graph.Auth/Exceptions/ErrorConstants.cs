@@ -18,12 +18,12 @@ namespace Microsoft.Graph.Auth
 
         internal static class Message
         {
-            internal const string AuthenticationChallengeRequired = "Authentication challange is required.";
+            internal const string AuthenticationChallengeRequired = "Authentication challenge is required.";
             internal const string MissingRetryAfterHeader = "Missing retry after header.";
             internal const string MissingClaim = "Missing '{0}' claim.";
             internal const string NullValue = "{0} cannot be null.";
             internal static string UnexpectedMsalException = "Unexpected exception returned from MSAL.";
-            internal static string UnexpectedException = "Unexpected exception occured while authenticating the request.";
+            internal static string UnexpectedException = "Unexpected exception occurred while authenticating the request.";
             internal const string InvalidJWT = "Invalid JWT access token.";
             internal const string EmptyScopes = "Scopes cannot be empty.";
         }
